@@ -1,0 +1,1 @@
+# Ignition.AspNetCore.HealthChecks.Samples
